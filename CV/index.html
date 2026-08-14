@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liam Shepard - CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary-color: #3d4b47;
+        --secondary-color: #2d4337;
+        --font-heading: "Montserrat", sans-serif;
+        --font-body: "Inter", "Segoe UI", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        font-family: var(--font-body);
+        color: #484c50;
+        background: #efefef;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .cv-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.9rem 1.5rem;
+        background: #2d4337;
+        color: #ffffff;
+        flex-shrink: 0;
+      }
+
+      .cv-bar h1 {
+        font-family: var(--font-heading);
+        font-size: 1.1rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+
+      .cv-bar a {
+        color: #ffffff;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        font-size: 0.95rem;
+        transition: border-color 0.2s ease;
+      }
+
+      .cv-bar a:hover {
+        border-color: rgba(255, 255, 255, 0.8);
+      }
+
+      .cv-bar-links {
+        display: flex;
+        gap: 1.2rem;
+      }
+
+      .cv-frame {
+        flex: 1;
+        width: 100%;
+        border: 0;
+        background: #efefef;
+      }
+
+      @media (max-width: 700px) {
+        .cv-bar {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.6rem;
+        }
+      }
+    </style>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-J6VTXZQ7E6"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-J6VTXZQ7E6");
+    </script>
+  </head>
+  <body>
+    <nav class="cv-bar">
+      <h1>Liam R. Shepard / CV</h1>
+      <div class="cv-bar-links">
+        <a href="/">Portfolio</a>
+        <a href="CV.pdf" download>Download PDF</a>
+      </div>
+    </nav>
+    <iframe class="cv-frame" src="CV.pdf" title="Liam Shepard CV"></iframe>
+  </body>
+</html>
